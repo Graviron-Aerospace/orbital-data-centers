@@ -56,3 +56,6 @@ The calculations and worked examples in this publication use stated assumptions 
 
 Website: https://graviron.space  
 Email: hello@graviron.space
+
+<img width="1734" height="907" alt="Whitepaper - Orbital Data Centers - A Quantitative View - Opengraph Image" src="https://github.com/user-attachments/assets/6e900d1f-f4b4-447f-87b8-80e50c0bf990" />
+
