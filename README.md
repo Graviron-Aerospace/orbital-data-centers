@@ -3,7 +3,7 @@
 **Graviron Aerospace, Inc.**  
 White Paper · Version 1.0 · December 2026
 
-[Read the White Paper (PDF)](publication/(v1.0) Orbital Data Centers - A Quantitative View - Whitepaper - Graviron Aerospace.pdf)
+[Read the White Paper (PDF) on Website](https://graviron.space/whitepaper)
 
 ## Overview
 
